@@ -1,0 +1,4 @@
+console.log("Halo, Perkenalkan nama saya Raditya Farhan Rizqullah Ramadhan, Bisa di panggil Radit")
+console.log("Saya berasal dari kota Surabaya")
+console.log("Asal sekolah saya adalah SMP A Wahid Hasyim Tebuireng")
+console.log("Alasan saya ingin bersekolah di SMK Telkom Malang adalah karena saya ingin belajar lebih banyak tentang dunia IT dan teknologi. Saya tertarik mempelajari pemrograman, jaringan komputer, dan pengembangan aplikasi agar dapat menciptakan solusi nyata yang bermanfaat bagi banyak orang. Di sekolah ini saya juga berharap mendapatkan bimbingan dari guru yang berpengalaman serta kesempatan untuk mengikuti proyek dan kompetisi yang bisa meningkatkan keterampilan dan pengalaman praktis saya.")
