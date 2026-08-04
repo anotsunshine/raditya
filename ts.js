@@ -1,0 +1,13 @@
+"use strict";
+let angka = 200;
+const nama = "Radit";
+const Nama = "junadi";
+let kondisi = true;
+let nilai;
+let data = null;
+console.log(angka);
+console.log(nama);
+console.log(Nama);
+console.log(kondisi);
+console.log(nilai);
+console.log(data);
